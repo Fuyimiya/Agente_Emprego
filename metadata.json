@@ -1,0 +1,6 @@
+{
+  "name": "EditalRadar — Agente de Busca de Vagas e Concursos",
+  "description": "Agente automatizado com web scraping real, deduplicação em banco SQLite, filtragem por critérios e avaliação de compatibilidade via Google Gemini, acompanhado do projeto completo em Python para portfólio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
