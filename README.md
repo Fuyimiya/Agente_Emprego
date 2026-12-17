@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya-neon.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya-centralizado.jpg" alt="FUJIMIYA" width="100%" />
 </p>
 
 # 🤖 EditalRadar — Agente_Emprego
@@ -37,4 +37,4 @@ Instale as dependências do projeto, configure a chave do Google Gemini e execut
 
 **Josué Rodrigues dos Santos**
 
-<p align="center"><em>💜 Sonhe. Crie. Evolua. 🩷</em></p>
+<p align="center"><em>💜 🩷</em></p>
