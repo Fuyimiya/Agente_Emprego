@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" /><br/><img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,35:542A78,70:7B2FF7,100:FF2E9A&height=12" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
 </p>
 
 <h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1>
