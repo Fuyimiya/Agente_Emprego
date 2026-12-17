@@ -1,3 +1,23 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+</p>
+
+<h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1>
+
+<p align="center">
+  <strong>Sonhe. Crie. Evolua.</strong><br />
+  <em>夢みて、創って、進化する。</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FUJIMIYA-111111?style=for-the-badge" alt="FUJIMIYA" />
+  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-542A78?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
+</p>
+
+<p align="center"><strong>🤖 Agente_Emprego — EditalRadar</strong></p>
+
+---
+
 # EditalRadar — Agente_Emprego
 
 Agente de busca de vagas e concursos com web scraping, SQLite e Google Gemini.
@@ -30,7 +50,7 @@ Tecnologias e bibliotecas que aparecem nos arquivos do repositório:
 - Google Gemini, com `@google/genai`
 - dotenv, JSZip, Lucide React e Motion
 
-O arquivo `requirements.txt` também lista dependências Python: `requests`, `beautifulsoup4`, `google-genai`, `python-dotenv` e `pydantic`.
+O arquivo `requirements.txt` também lista dependências Python: `requests`, `beautifulsoup4`, `google-genai` e `python-dotenv`.
 
 ## Como rodar
 
@@ -41,17 +61,8 @@ npm install
 npm run dev
 ```
 
-O script `dev` (e também o `start`) executa `tsx server.ts`. O servidor usa a porta `3000`, definida em `server.ts`.
+O script `dev` executa `tsx server.ts`.
 
-Antes de rodar, configure as variáveis indicadas em `.env.example`:
+---
 
-- `GEMINI_API_KEY`
-- `APP_URL`
-
-Outros scripts disponíveis em `package.json`:
-
-```bash
-npm run build
-npm run preview
-npm run lint
-```
+<p align="center"><em>🖤💜 <strong>FUJIMIYA</strong> — Sonhe. Crie. Evolua. 💜🖤</em></p>
