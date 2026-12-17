@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" /><br/><img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,35:542A78,70:7B2FF7,100:FF2E9A&height=12" width="100%" alt="" />
 </p>
 
 <h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1>
@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/FUJIMIYA-111111?style=for-the-badge" alt="FUJIMIYA" />
-  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-542A78?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
+  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-FF2E9A?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
 </p>
 
 <p align="center"><strong>🤖 Agente_Emprego — EditalRadar</strong></p>
